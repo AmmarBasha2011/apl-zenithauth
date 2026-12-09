@@ -1,20 +1,20 @@
 {
-  "name": "zenithauth",
-  "package": "zenithauth",
-  "version": "1.0.0",
-  "title": "مكتبة zenithauth — مكتبة zenithauth للغة APL للغة APL",
-  "description": "مكتبة zenithauth للغة APL. كلمات عربية للغة APL تلف حزمة zenithauth.",
-  "entry": "zenithauth_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zenithauth"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zenithauth"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zenithauth"
+ "name": "zenithauth",
+ "package": "zenithauth",
+ "version": "1.0.0",
+ "title": "مكتبة zenithauth للغة APL",
+ "description": "مكتبة zenithauth للغة APL. كلمات عربية للغة APL تلف حزمة zenithauth.",
+ "entry": "zenithauth_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zenithauth"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zenithauth"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zenithauth"
 }
